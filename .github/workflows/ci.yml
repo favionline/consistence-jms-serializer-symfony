@@ -8,6 +8,8 @@ on:
 
 env:
     CONSISTENCE_PHP_VERSION: '7.4'
+    # CI installs pinned development tools and lowest supported dependencies, some of which have security advisories
+    COMPOSER_NO_SECURITY_BLOCKING: '1'
 
 jobs:
     composer-validate:
